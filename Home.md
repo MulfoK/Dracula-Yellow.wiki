@@ -11,7 +11,3 @@ Then, drag the extracted folder into this folder.
 
 Now, go into GameMaker, and under Preferences, go to general settings and change your theme!
 Huzzah! Once you restart the IDE you should have the new theme loaded. Enjoy!
-
-SCREENSHOTS:
-![](https://imgur.com/a/7HuhwaX)
-![](https://imgur.com/a/bhw50s1)
